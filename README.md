@@ -17,6 +17,8 @@ class-activity-turns/
     ├── game.c       # Bucle de turnos, desafíos sencillo/difícil y condición de victoria
     ├── storage.c    # Lectura/escritura de { currentTurn, lifes, coinsAmount } y oasis.txt
     └── ui.c         # Interfaz de consola y lectura robusta de números (sin bucles infinitos)
+└── tests/
+    └── test_game.c  # Tests simples con archivos mock (storage y oasis)
 ```
 
 ## Compilar y ejecutar
@@ -24,6 +26,7 @@ class-activity-turns/
 ```bash
 make
 make run
+make test
 ```
 
 Para limpiar los archivos compilados y los ficheros generados:

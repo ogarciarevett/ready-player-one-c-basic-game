@@ -4,4 +4,8 @@ cmake-build-*/
 *.o
 storage.txt
 oasis.txt
+tests/mock_storage.txt
+tests/mock_oasis.txt
+mock_storage.txt
+mock_oasis.txt
 .DS_Store

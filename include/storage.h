@@ -3,8 +3,13 @@
 
 #include "game.h"
 
+#ifndef STORAGE_FILE
 #define STORAGE_FILE "storage.txt"
+#endif
+
+#ifndef HISTORY_FILE
 #define HISTORY_FILE "oasis.txt"
+#endif
 
 /*
  * Lee el estado desde storage.txt ({ currentTurn, lifes, coinsAmount }).
